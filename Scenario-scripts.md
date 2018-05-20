@@ -60,7 +60,7 @@ Note that this example assumes you are viewing the CSV in a raw text editor (suc
 | :---: | :---: |
 | ...,"test, test",... | test, test |
 | ...,"test[new line]test",... | test [new line] test |
-| ...,""This is some sample dialogue."",... | "This is some sample dialogue."
+| ...,"""This is some sample dialogue.""",... | "This is some sample dialogue."
 | ...,"This is a character describing the scene.",... | This is a character describing the scene.
 | ...,"(This is a character thinking.)",... | (This is a character thinking.)
 
