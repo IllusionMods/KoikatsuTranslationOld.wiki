@@ -6,29 +6,30 @@ For the sake of easier merging, it will be ideal to make your directory structur
 [Root Koikatsu Folder]
 	/BepInEx
 		/Translation
-			/CharacterMaker
-				CharacterMaker.txt
-			/Downloader
-				CardDownloader.txt
-			/Global
-				[Any global-stringed textfiles]
 			/Images
 				/CharaStudio
 					[Scenes + Dump TXTs]
 						[Dumped Scenes]
 							[Dumped Graphics]
-				/Koikatsu
+				/Koikatu
 					[Scenes + Dump TXTs]
 						[Dumped Scenes]
 							[Dumped Graphics]
-			/Options
-				[Options menu textfiles]
-			/Scenario
+			/scenario
 				/[c* and op folders as appropriate]
 					/00
 						[*.csv]
-			/Studio
-				[Studio translation TXTs]
-			/Uploader
-				CardUploader.txt
+			/Text
+				/CharacterMaker
+					CharacterMaker.txt
+				/Downloader
+					CardDownloader.txt
+				/Global
+					[Any global-stringed textfiles]
+				/Options
+					[Options menu textfiles]
+				/Studio
+					[Studio translation TXTs]
+				/Uploader
+					CardUploader.txt
 </pre>
