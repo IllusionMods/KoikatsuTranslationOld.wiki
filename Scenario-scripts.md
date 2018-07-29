@@ -8,6 +8,8 @@ An example .csv file would be located in `scenario/c00/00/5.csv`.
 
 Here's a list of what the personality numbers map to. Some characters have two different personality names - an internal name (used only in game code), as well as an external name (what the character maker/etc. shows). Both of these will be followed by the current translated name we are using, and then the ID number for that character/personality.
 
+Note that personality c30 is included as part of Patch 0727, and c31-c33 are only included if you get the Additional Personalities Pack pay-for DLC.
+
 | Internal Name | External Name | Translation | ID Number |
 | :---: |  :---: |  :---: |  :---: |
 | セクシーお姉さま | セクシー | Sexy | c00 |
@@ -40,6 +42,10 @@ Here's a list of what the personality numbers map to. Some characters have two d
 | 意地っ張り | 意地っ張り | Stubborn | c27 |
 | ロリババア | のじゃっ子 | Old-Fashioned | c28 |
 | 素直クール | 素直クール | Humble | c29 |
+| ??? | 気さく | Friendly | c30 |
+| ??? | 勝ち気 | Willful | c31 |
+| ??? | 誠実 | Honest | c32 |
+| ??? | 艶やか | Glamorous | c33 |
 | N/A | リナ・ロベール | Lina Robert | c-1 |
 | N/A | 橋本麗奈 | Hashimoto Reina | c-2 |
 | N/A | 櫻井野乃花 | Sakurai Nonoka | c-4 |
