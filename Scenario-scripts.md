@@ -4,7 +4,12 @@ To allow injection of the scripts into the game to replace the ones for the dial
 
 This generally follows the format of `scenario/{personality number}/00/` being the containing folder for that personality, and all the relevant scripts for that personality inside that folder.
 
-An example .csv file would be located in `scenario/c00/00/5.csv`.
+An example .csv file would be located in `scenario/c00/00/5.csv`. Note that with game patches, there may be some extra events in other folders (specifically, most generics have a 12 and 13 folder), and the DLC Personalities only have a folder that's 14, 15, 16, or 17 depending on the personality. In general, the plugins will load the latest version of a file. Here's a little table that will hopefully help explain this.
+
+| Situation | Result |
+| :---: |  :---: |
+| Filename only used once | File is current file to edit unless another patch updates |
+| Filename use in multiple folders | Latest folder/file takes precedence, ignore earlier file |
 
 Here's a list of what the personality numbers map to. Some characters have two different personality names - an internal name (used only in game code), as well as an external name (what the character maker/etc. shows). Both of these will be followed by the current translated name we are using, and then the ID number for that character/personality.
 
