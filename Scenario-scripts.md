@@ -93,9 +93,6 @@ There is a lot of extra information in the script files that could get in your w
 
 Fortunately, the answer to "What do I touch" is easy: Every line that has the number `16` in the third column is textual content to be translated.
 
-For example:
-![](https://a.safe.moe/sfqphjP.png)
-
 Simply put, if the third column does not have `16` in it, do not touch the line period, and if it does, only touch the dialogue (sixth column) and, if necessary, a character's name in the fifth column (unless it's a token - then don't touch the fifth column for that particular line). ***MESSING WITH ANYTHING ELSE WILL CAUSE UNPREDICTABLE RESULTS.***
 
 If you are using a program such as Excel or LibreOffice to edit the CSVs, you can hide all columns except for the third, fifth, and sixth to make this much less likely to happen.
