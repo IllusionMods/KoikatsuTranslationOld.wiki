@@ -51,6 +51,10 @@ Note that personality c30 is included as part of Patch 0727, and c31-c33 are onl
 | ??? | 勝ち気 | Willful | c31 |
 | ??? | 誠実 | Honest | c32 |
 | ??? | 艶やか | Glamorous | c33 |
+| ??? | 帰国子女 | Returnee| c34 |
+| ??? | 方言娘 | Slangy | c35 |
+| ??? | Ｓッ気 | Sadistic | c36 |
+| ??? | 無感情 | Emotionless | c37 |
 | N/A | リナ・ロベール | Lina Robert | c-1 |
 | N/A | 橋本麗奈 | Hashimoto Reina | c-2 |
 | N/A | 櫻井野乃花 | Sakurai Nonoka | c-4 |
